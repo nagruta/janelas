@@ -1,6 +1,8 @@
 #!/bin/bash
 PATH_TO_THIS=`dirname $0`
-source $PATH_TO_THIS/env-ansible
+cd $PATH_TO_THIS/..
+source a/env-ansible
+cd $PATH_CONF_ANSIBLE
 if [ $# -lt 1 ]
 then
     echo ""

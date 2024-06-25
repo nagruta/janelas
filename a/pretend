@@ -1,11 +1,13 @@
 #!/bin/bash
 PATH_TO_THIS=`dirname $0`
+cd $PATH_TO_THIS/..
+source a/env-ansible
+cd $PATH_CONF_ANSIBLE
 if [ $# -lt 1 ]
 then
     echo ""
     echo usage: "$0 <playbook name between apb-???.yml> [args]"
     echo ".....available playbook names:"
-    source $PATH_TO_THIS/env-ansible
     for FILE in `ls apb-*.yml`
     do
       [[ $FILE =~ apb-(.*).yml$ ]]
